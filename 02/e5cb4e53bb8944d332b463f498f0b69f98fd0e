@@ -1,0 +1,30 @@
+netlify.toml
+  h_c2aff99a86a192 32-37
+src/components/AwardsMarquee.astro
+  h_c2aff99a86a192 3,59
+src/components/Footer.astro
+  h_c2aff99a86a192 34
+src/components/GetInTouch.astro
+  h_c2aff99a86a192 13,15-16,24-25,53,57,63
+src/components/InsightOrchestrationDiagram.astro
+  h_c2aff99a86a192 1-269
+src/components/NavigationBar.astro
+  h_c2aff99a86a192 39,46,51-53,56,65
+src/pages/index.astro
+  h_c2aff99a86a192 58-88,91,93-94,140-142
+src/pages/insight-orchestration.astro
+  h_c2aff99a86a192 8-17,19,23-43,46-48,50-54,57-61,64-68,71-82,87-94,115-116,121,123-128,130-136,141,144,147-148,153-154,159,163,166-167,182-208,210,225-226,230-234
+src/pages/services.astro
+  h_c2aff99a86a192 46-50,55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "02e5cb4e53bb8944d332b463f498f0b69f98fd0e",
+  "prompts": {},
+  "humans": {
+    "h_c2aff99a86a192": {
+      "author": "Simon Dunkelman <simon@dunkelman.xyz>"
+    }
+  }
+}
