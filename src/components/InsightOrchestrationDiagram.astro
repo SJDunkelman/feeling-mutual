@@ -1,0 +1,269 @@
+---
+/*
+  Inline SVG recreation of the Insight Orchestration diagram from the client's brief.
+  Can be swapped directly for a client-supplied PNG/SVG asset when provided.
+*/
+---
+
+<div class="w-full rounded-lg bg-[#F7EEEA] p-4 sm:p-5 shadow-e2">
+  <svg
+    viewBox="0 0 640 430"
+    class="block h-auto w-full"
+    role="img"
+    aria-label="Insight Orchestration diagram showing Insight feeding Innovation, Product, Marketing and CX through a five-step loop of Review, Pilot, Upskill, Embed and Optimise, leading to Ideas that work."
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <defs>
+      <linearGradient id="io-ribbon-innovation" x1="0%" y1="100%" x2="0%" y2="0%">
+        <stop offset="0%" stop-color="#2F4C33" stop-opacity="0.22" />
+        <stop offset="50%" stop-color="#A86B5E" stop-opacity="0.22" />
+        <stop offset="100%" stop-color="#7D1635" stop-opacity="0.34" />
+      </linearGradient>
+      <linearGradient id="io-ribbon-product" x1="0%" y1="100%" x2="0%" y2="0%">
+        <stop offset="0%" stop-color="#2F4C33" stop-opacity="0.22" />
+        <stop offset="50%" stop-color="#75847F" stop-opacity="0.22" />
+        <stop offset="100%" stop-color="#314275" stop-opacity="0.34" />
+      </linearGradient>
+      <linearGradient id="io-ribbon-marketing" x1="0%" y1="100%" x2="0%" y2="0%">
+        <stop offset="0%" stop-color="#2F4C33" stop-opacity="0.22" />
+        <stop offset="50%" stop-color="#CE7D60" stop-opacity="0.24" />
+        <stop offset="100%" stop-color="#EC5745" stop-opacity="0.34" />
+      </linearGradient>
+      <linearGradient id="io-ribbon-cx" x1="0%" y1="100%" x2="0%" y2="0%">
+        <stop offset="0%" stop-color="#2F4C33" stop-opacity="0.22" />
+        <stop offset="50%" stop-color="#8A7656" stop-opacity="0.22" />
+        <stop offset="100%" stop-color="#7A5B40" stop-opacity="0.34" />
+      </linearGradient>
+      <linearGradient id="io-ribbon-down" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#2F4C33" stop-opacity="0.24" />
+        <stop offset="100%" stop-color="#F1D7BD" stop-opacity="0.55" />
+      </linearGradient>
+    </defs>
+
+    <!-- Soft curved ribbons from Insight up to the 4 team circles -->
+    <path
+      d="M 294 218 C 258 178, 126 174, 114 134"
+      fill="none"
+      stroke="url(#io-ribbon-innovation)"
+      stroke-width="34"
+      stroke-linecap="round"
+    />
+    <path
+      d="M 308 214 C 288 180, 256 170, 251 134"
+      fill="none"
+      stroke="url(#io-ribbon-product)"
+      stroke-width="32"
+      stroke-linecap="round"
+    />
+    <path
+      d="M 332 214 C 352 180, 384 170, 389 134"
+      fill="none"
+      stroke="url(#io-ribbon-marketing)"
+      stroke-width="32"
+      stroke-linecap="round"
+    />
+    <path
+      d="M 346 218 C 382 178, 514 174, 526 134"
+      fill="none"
+      stroke="url(#io-ribbon-cx)"
+      stroke-width="34"
+      stroke-linecap="round"
+    />
+
+    <!-- Soft downward ribbon behind bottom arrow -->
+    <path
+      d="M 320 330 L 320 364"
+      fill="none"
+      stroke="url(#io-ribbon-down)"
+      stroke-width="64"
+    />
+
+    <!-- Top Row: 4 Team Circles -->
+    <!-- Innovation (#7D1635) -->
+    <g transform="translate(114, 82)">
+      <circle r="58" fill="#7D1635" />
+      <g transform="translate(-16, -34)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 4a9 9 0 0 0-5.4 16.2c.9.7 1.4 1.8 1.4 2.9v.9h8v-.9c0-1.1.5-2.2 1.4-2.9A9 9 0 0 0 16 4Z" />
+        <path d="M12.5 27.5h7" />
+        <path d="M13.8 30.5h4.4" />
+      </g>
+      <text y="18" text-anchor="middle" fill="#FFFFFF" font-family="Neue Haas Unica, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700">Innovation</text>
+      <!-- Upward arrow into circle -->
+      <path d="M0 78 L0 64 M-5.5 69.5 L0 64 L5.5 69.5" fill="none" stroke="#7D1635" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+    </g>
+
+    <!-- Product (#314275) -->
+    <g transform="translate(251, 82)">
+      <circle r="58" fill="#314275" />
+      <g transform="translate(-16, -34)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 5 L28 11.5 L16 18 L4 11.5 Z" />
+        <path d="M4 17.5 L16 24 L28 17.5" />
+        <path d="M4 23.5 L16 30 L28 23.5" />
+      </g>
+      <text y="18" text-anchor="middle" fill="#FFFFFF" font-family="Neue Haas Unica, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700">Product</text>
+      <path d="M0 78 L0 64 M-5.5 69.5 L0 64 L5.5 69.5" fill="none" stroke="#314275" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+    </g>
+
+    <!-- Marketing (#EC5745) -->
+    <g transform="translate(389, 82)">
+      <circle r="58" fill="#EC5745" />
+      <g transform="translate(-16, -34)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 15 v6 a2 2 0 0 0 2 2 h3 l11 6 V7 L11 13 H8 a2 2 0 0 0-2 2Z" />
+        <path d="M22 14 a4 4 0 0 1 0 8" />
+        <path d="M10 23 l1.5 5.5" />
+      </g>
+      <text y="18" text-anchor="middle" fill="#FFFFFF" font-family="Neue Haas Unica, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700">Marketing</text>
+      <path d="M0 78 L0 64 M-5.5 69.5 L0 64 L5.5 69.5" fill="none" stroke="#EC5745" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+    </g>
+
+    <!-- CX (#7A5B40) -->
+    <g transform="translate(526, 82)">
+      <circle r="58" fill="#7A5B40" />
+      <g transform="translate(-16, -34)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="16" cy="11" r="4" />
+        <path d="M9.5 26 a6.5 6.5 0 0 1 13 0" />
+        <circle cx="6.5" cy="14" r="3" />
+        <path d="M2.5 26 a4.5 4.5 0 0 1 5.5-4.4" />
+        <circle cx="25.5" cy="14" r="3" />
+        <path d="M24 21.6 a4.5 4.5 0 0 1 5.5 4.4" />
+      </g>
+      <text y="18" text-anchor="middle" fill="#FFFFFF" font-family="Neue Haas Unica, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700">CX</text>
+      <path d="M0 78 L0 64 M-5.5 69.5 L0 64 L5.5 69.5" fill="none" stroke="#7A5B40" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+    </g>
+
+    <!-- Wide Dark Forest Green Pill: Insight Orchestration -->
+    <rect x="64" y="232" width="512" height="106" rx="53" fill="#2F4C33" />
+
+    <!-- Overlapping Center Circle: Insight -->
+    <g transform="translate(320, 206)">
+      <circle r="44" fill="#2F4C33" stroke="#F7EEEA" stroke-width="4" />
+      <!-- Ascending bar chart icon -->
+      <g transform="translate(-14, -24)" fill="#FFFFFF">
+        <rect x="1" y="16" width="4.5" height="9" rx="1" />
+        <rect x="8" y="12" width="4.5" height="13" rx="1" />
+        <rect x="15" y="7" width="4.5" height="18" rx="1" />
+        <rect x="22" y="2" width="4.5" height="23" rx="1" />
+      </g>
+      <text y="21" text-anchor="middle" fill="#FFFFFF" font-family="Neue Haas Unica, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700">Insight</text>
+    </g>
+
+    <!-- Pill Heading -->
+    <text x="320" y="264" text-anchor="middle" fill="#FFFFFF" font-family="Neue Haas Unica, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.01em">Insight Orchestration</text>
+
+    <!-- 5-Step Process Loop inside the green pill -->
+    <!-- Review -->
+    <g transform="translate(132, 294)">
+      <g transform="translate(-11, -18)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="9.5" cy="9.5" r="6.5" />
+        <path d="M14.5 14.5 L20 20" />
+      </g>
+      <text y="19" text-anchor="middle" fill="#FFFFFF" font-family="Neue Haas Unica, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="500">Review</text>
+    </g>
+
+    <!-- Arrow 1 -->
+    <path d="M167 291 L188 291 M183 286.5 L188 291 L183 295.5" fill="none" stroke="#D5E3D7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Pilot -->
+    <g transform="translate(226, 294)">
+      <g transform="translate(-11, -18)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8.5 3 h5" />
+        <path d="M9.5 3 v6 l-5.5 10 a2 2 0 0 0 1.8 3 h10.4 a2 2 0 0 0 1.8-3 L12.5 9 V3" />
+        <path d="M6.8 16.5 h8.4" />
+      </g>
+      <text y="19" text-anchor="middle" fill="#FFFFFF" font-family="Neue Haas Unica, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="500">Pilot</text>
+    </g>
+
+    <!-- Arrow 2 -->
+    <path d="M261 291 L282 291 M277 286.5 L282 291 L277 295.5" fill="none" stroke="#D5E3D7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Upskill -->
+    <g transform="translate(320, 294)">
+      <g transform="translate(-12, -18)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 4 L23 9.5 L12 15 L1 9.5 Z" />
+        <path d="M5 12 v5.5 c0 1.8 3.1 3.5 7 3.5 s7-1.7 7-3.5 V12" />
+        <path d="M23 9.5 v7" />
+      </g>
+      <text y="19" text-anchor="middle" fill="#FFFFFF" font-family="Neue Haas Unica, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="500">Upskill</text>
+    </g>
+
+    <!-- Arrow 3 -->
+    <path d="M356 291 L377 291 M372 286.5 L377 291 L372 295.5" fill="none" stroke="#D5E3D7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Embed -->
+    <g transform="translate(414, 294)">
+      <g transform="translate(-11, -18)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M11 3 L20.5 8 L11 13 L1.5 8 Z" />
+        <path d="M1.5 12.5 L11 17.5 L20.5 12.5" />
+        <path d="M1.5 17 L11 22 L20.5 17" />
+      </g>
+      <text y="19" text-anchor="middle" fill="#FFFFFF" font-family="Neue Haas Unica, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="500">Embed</text>
+    </g>
+
+    <!-- Arrow 4 -->
+    <path d="M449 291 L470 291 M465 286.5 L470 291 L465 295.5" fill="none" stroke="#D5E3D7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Optimise -->
+    <g transform="translate(508, 294)">
+      <g transform="translate(-11, -17)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 16 L8.5 9.5 L13 13.5 L20 6" />
+        <path d="M15 6 h5 v5" />
+      </g>
+      <text y="19" text-anchor="middle" fill="#FFFFFF" font-family="Neue Haas Unica, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="500">Optimise</text>
+    </g>
+
+    <!-- Thin curved return arrow from Optimise back to Review -->
+    <path
+      d="M508 317 C508 328, 496 329, 480 329 L160 329 C144 329, 132 328, 132 318"
+      fill="none"
+      stroke="#DCE8DE"
+      stroke-width="1.5"
+      stroke-linecap="round"
+      opacity="0.85"
+    />
+    <path
+      d="M128 322 L132 317 L136 322"
+      fill="none"
+      stroke="#DCE8DE"
+      stroke-width="1.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      opacity="0.85"
+    />
+
+    <!-- Downward arrow into Ideas that work -->
+    <path
+      d="M320 342 L320 364 M313 357.5 L320 364.5 L327 357.5"
+      fill="none"
+      stroke="#2F4C33"
+      stroke-width="2.4"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+
+    <!-- Bottom Pill: Ideas that work -->
+    <g transform="translate(320, 392)">
+      <rect x="-126" y="-23" width="252" height="46" rx="23" fill="#F1D7BD" />
+      <!-- Sprout icon sitting above/centered into top of pill -->
+      <g transform="translate(0, -25)" fill="#2F4C33">
+        <path d="M0 12 L0 2" stroke="#2F4C33" stroke-width="2.1" stroke-linecap="round" />
+        <path d="M0 6 C-2 -2, -10 -4, -14 -3 C-13 4, -8 8, 0 8 Z" />
+        <path d="M0 6 C2 -2, 10 -4, 14 -3 C13 4, 8 8, 0 8 Z" />
+      </g>
+      <text y="6" text-anchor="middle" fill="#1D1917" font-family="Neue Haas Unica, Helvetica Neue, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.015em">Ideas that work</text>
+
+      <!-- Left coral-orange starburst rays -->
+      <g stroke="#EC7045" stroke-width="2.5" stroke-linecap="round">
+        <line x1="-152" y1="-12" x2="-141" y2="-7" />
+        <line x1="-156" y1="0" x2="-143" y2="0" />
+        <line x1="-152" y1="12" x2="-141" y2="7" />
+      </g>
+
+      <!-- Right coral-orange starburst rays -->
+      <g stroke="#EC7045" stroke-width="2.5" stroke-linecap="round">
+        <line x1="152" y1="-12" x2="141" y2="-7" />
+        <line x1="156" y1="0" x2="143" y2="0" />
+        <line x1="152" y1="12" x2="141" y2="7" />
+      </g>
+    </g>
+  </svg>
+</div>

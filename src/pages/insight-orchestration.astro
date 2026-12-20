@@ -1,0 +1,240 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Section from '../components/Section.astro';
+import NavigationBar from '../components/NavigationBar.astro';
+import Footer from '../components/Footer.astro';
+import GetInTouch from '../components/GetInTouch.astro';
+import CustomerReviewCard from '../components/CustomerReviewCard.astro';
+import AwardsMarquee from '../components/AwardsMarquee.astro';
+import InsightOrchestrationDiagram from '../components/InsightOrchestrationDiagram.astro';
+import {
+  ArrowRight,
+  ChartColumn,
+  Lightbulb,
+  Megaphone,
+  Users,
+  Layers,
+} from '@lucide/astro';
+
+import TomStazicker from '../images/profiles/tom-stazicker.png';
+import CarolineHayter from '../images/profiles/caroline-hayter.jpeg';
+import FranWalton from '../images/profiles/fran-walton.png';
+
+const modules = [
+  {
+    title: 'Review',
+    body: 'We review how insight works today, prioritise where AI adds most value, then assess the tools and methods that fit. You get an independent view and support building the business case.',
+  },
+  {
+    title: 'Pilot',
+    body: 'We help you choose what to pilot, then design, resource and run it — as required — with clear measures of success. Rigorous trials reveal what works and set best practice for wider use.',
+  },
+  {
+    title: 'Upskill',
+    body: 'We train your teams to use AI for insight with judgement, so you gain efficiency without compromising validity or best practice.',
+  },
+  {
+    title: 'Embed',
+    body: 'We help you build new AI-powered insight workflows into everyday processes, with clear guidelines, quality checks and data governance. This encourages authentic insight flows to the teams that need it.',
+  },
+  {
+    title: 'Optimise',
+    body: 'We help track value and performance, refine what is needed and overcome obstacles. What we learn feeds the next review, so the approach keeps proving its worth and improving.',
+  },
+];
+
+/* Icon badges match the Hero diagram's palette and icon language. When bespoke
+   client visuals are supplied, swap the badge div below for an <Image>. */
+const audiences = [
+  {
+    title: 'Insight',
+    body: 'Get more value, time and impact from the same budget and team. Free your researchers from repetitive work, keep critical thinking sharp, and be the source of AI-enabled insight for the business.',
+    badgeClass: 'bg-[#2F4C33] text-white',
+    spanClass: 'lg:col-span-2',
+    icon: ChartColumn,
+  },
+  {
+    title: 'Marketing',
+    body: 'Build faster, more authentic customer understanding into strategy and creative development. We help you choose the right mix of AI tools, synthetic personas and real-customer research, so ideas are tested against evidence you can trust before you commit.',
+    badgeClass: 'bg-[#EC5745] text-white',
+    spanClass: 'lg:col-span-2',
+    icon: Megaphone,
+  },
+  {
+    title: 'Innovation and product',
+    body: 'Build customer insight into discovery and development at the pace your team needs. We help you combine quick AI-enabled research, synthetic screening and deeper qual, so you can test early, iterate fast and commit with confidence.',
+    badgeClass: 'bg-[#7D1635] text-white',
+    spanClass: 'lg:col-span-2',
+    icon: Lightbulb,
+  },
+  {
+    title: 'CX',
+    body: 'Connect what your CX data shows with why customers feel the way they do. We help you build qualitative insight, including qual at scale and AI analysis of feedback, into journey and service decisions, so improvements target what matters most.',
+    badgeClass: 'bg-[#7A5B40] text-white',
+    spanClass: 'lg:col-span-3',
+    icon: Users,
+  },
+  {
+    title: 'Teams building synthetic personas and digital twins',
+    body: 'Your models are only as good as the human data behind them. We help you plan what data you need, from whom and how often, choose the right methods, and test whether they measurably improve outputs.',
+    badgeClass: 'bg-[#314275] text-white',
+    spanClass: 'md:col-span-2 lg:col-span-3',
+    icon: Layers,
+  },
+];
+
+const testimonials = [
+  {
+    headline: '50% increase in sales',
+    quote: 'After acting on their recommendations we had an uplift of over 50% in website sales and reengineered our retention strategy.',
+    name: 'Tom Stazicker',
+    jobRole: 'CEO',
+    company: 'Virgin Pure',
+    image: TomStazicker,
+  },
+  {
+    headline: 'It really allowed us to sharpen our focus',
+    quote: 'The online qual training embraced the latest thinking on the subject and included a plethora of practical tips.',
+    name: 'Caroline Hayter',
+    jobRole: 'Founder',
+    company: 'Acacia Avenue',
+    image: CarolineHayter,
+  },
+  {
+    headline: 'Upskilled our global workforce',
+    quote: 'They truly get how insight inspires agile innovation. The training across our global offices helped us upskill in digital ethnography.',
+    name: 'Fran Walton',
+    jobRole: 'Head of Insight',
+    company: 'Publicis Sapient',
+    image: FranWalton,
+  },
+];
+---
+
+<Layout
+  title="Insight Orchestration | Feeling Mutual"
+  description="We work alongside your teams to build the tools, skills and systems that make AI-powered insight fast, authentic and trusted."
+>
+  <Section tone="deep" pad="none">
+    <NavigationBar tone="dark" cta />
+
+    <div class="grid items-center gap-x-10 gap-y-12 pt-10 pb-20 md:pt-16 md:pb-28 lg:grid-cols-12">
+      <div class="lg:col-span-6">
+        <p class="pb-5 text-sm sm:text-base font-medium uppercase tracking-[0.12em] text-brand-300">
+          Insight Orchestration
+        </p>
+        <h1 class="text-display text-ink-50 max-w-display">
+          Orchestrate Insight with AI
+        </h1>
+        <p class="pt-8 text-lg font-light text-brand-100 max-w-measure">
+          We work alongside your teams to build the tools, skills and systems that make
+          AI-powered insight fast, authentic and trusted.
+        </p>
+
+        <p class="mt-7 border-l-2 border-brand-300/60 pl-4 text-base font-light text-brand-100/80 max-w-measure">
+          Five consultancy modules, used on their own or together, for insight, marketing,
+          CX, product and innovation teams.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-x-8 gap-y-4 pt-10">
+          <a
+            href="mailto:tom@feelingmutual.com?subject=Insight%20Orchestration"
+            class="group inline-flex items-center gap-2.5 rounded-md bg-brand-300 px-6 py-3.5 text-base font-medium text-brand-800 transition-colors duration-text hover:bg-ink-50"
+          >
+            Start a conversation
+            <ArrowRight class="w-4 h-4 translate-y-px transition-transform group-hover:translate-x-1" />
+          </a>
+          <a href="#how-it-works" class="link text-base text-brand-100 transition-colors duration-text hover:text-brand-300">
+            See the five modules
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <InsightOrchestrationDiagram />
+      </div>
+    </div>
+  </Section>
+
+  <Section id="how-it-works" tone="paper" pad="lg">
+    <div class="grid gap-x-12 lg:grid-cols-12">
+      <div class="lg:col-span-4">
+        <h2 class="text-3xl text-ink-900 max-w-display">
+          How Insight Orchestration works
+        </h2>
+        <p class="pt-6 text-lg font-light text-ink-600 max-w-measure">
+          We guide you, from selecting the right AI methods and technologies to ensuring
+          they work well across your team and the business.
+        </p>
+      </div>
+
+      <ul class="mt-12 flex flex-col gap-16 lg:col-span-7 lg:col-start-6 lg:mt-0 lg:pt-1">
+        {modules.map((m) => (
+          <li class="flex flex-col gap-2">
+            <h3 class="text-xl text-ink-900">{m.title}</h3>
+            <p class="text-base font-light text-ink-600 max-w-measure">{m.body}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </Section>
+
+  <Section id="who-it-helps" tone="warm" pad="lg">
+    <div class="grid gap-x-12 pb-16 md:pb-20 lg:grid-cols-12">
+      <h2 class="text-display text-ink-900 max-w-display lg:col-span-6">
+        Who it helps
+      </h2>
+      <p class="mt-8 text-lg font-light text-ink-600 max-w-measure lg:col-span-5 lg:col-start-8 lg:mt-0 lg:pt-1.5">
+        Insight Orchestration can start with the insight team, or be tailored to other
+        teams, from marketing to innovation, product and CX.
+      </p>
+    </div>
+
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-6">
+      {audiences.map((a) => {
+        const Icon = a.icon;
+        return (
+          <article class={`flex flex-col gap-4 rounded-lg bg-ink-50 p-7 shadow-e1 md:p-8 ${a.spanClass}`}>
+            <div class={`flex h-12 w-12 items-center justify-center rounded-full ${a.badgeClass}`} aria-hidden="true">
+              <Icon class="h-6 w-6" />
+            </div>
+            <h3 class="text-xl text-ink-900">{a.title}</h3>
+            <p class="text-base font-light text-ink-600">{a.body}</p>
+          </article>
+        );
+      })}
+    </div>
+  </Section>
+
+  <Section tone="deep" pad="lg">
+    <h2 class="text-display text-ink-50 max-w-display pb-20 md:pb-28">What clients say</h2>
+    <div class="grid gap-6 md:grid-cols-3">
+      {testimonials.map((t) => (
+        <CustomerReviewCard
+          headline={t.headline}
+          subheading={t.quote}
+          name={t.name}
+          jobRole={t.jobRole}
+          company={t.company}
+          imageSrc={t.image.src}
+        />
+      ))}
+    </div>
+  </Section>
+
+  <AwardsMarquee />
+
+  <Section tone="ink" pad="lg">
+    <GetInTouch
+      tone="dark"
+      headline="Please get in touch to discuss how you can orchestrate Insight effectively across your business with AI"
+      headlineSize="compact"
+      subheading=""
+      ctaLabel="Start a conversation"
+      subject="Insight Orchestration"
+    />
+    <div class="pt-24">
+      <Footer tone="dark" />
+    </div>
+  </Section>
+</Layout>

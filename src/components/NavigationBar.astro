@@ -36,25 +36,24 @@ const t = tone === 'dark'
 
 const links = [
   { href: '/services', label: 'Services' },
-  { href: '/training', label: 'Training' },
+  { href: '/insight-orchestration', label: 'Insight Orchestration' },
   { href: '/#clients', label: 'Clients' },
   { href: '/blog',     label: 'Blog' },
 ];
 ---
 
 <header class="w-full">
-  <nav class="flex items-center justify-between gap-8 py-7">
+  <nav class="flex items-center justify-between gap-4 py-7 lg:gap-8">
     <a href="/" class={`shrink-0 transition-colors duration-text ${t.logo}`} aria-label="Feeling Mutual — home">
       <Logo variant="full" class="w-44 md:w-48" />
     </a>
 
-    <!-- `md:` not `lg:`: the links plus the CTA measure 460px and the logo 192px,
-         so the row fits from about 800px. It was showing a burger at 900px with
-         586px of free space. `md:gap-6` absorbs the 768px case. -->
-    <ul class="hidden md:flex items-center gap-6 lg:gap-10">
+    <!-- `md:` not `lg:`: the links plus the CTA fit across tablet widths with
+         tighter `gap-5` and `whitespace-nowrap`. -->
+    <ul class="hidden md:flex items-center gap-5 lg:gap-9">
       {links.map(l => (
         <li>
-          <a href={l.href} class={`text-sm font-normal tracking-wide transition-colors duration-text ${t.link}`}>
+          <a href={l.href} class={`whitespace-nowrap text-sm font-normal tracking-wide transition-colors duration-text ${t.link}`}>
             {l.label}
           </a>
         </li>
@@ -63,7 +62,7 @@ const links = [
         <li>
           <a
             href="mailto:tom@feelingmutual.com"
-            class={`inline-flex rounded-md px-5 py-2.5 text-sm font-medium transition-colors duration-text ${t.ctaBtn}`}
+            class={`inline-flex whitespace-nowrap rounded-md px-5 py-2.5 text-sm font-medium transition-colors duration-text ${t.ctaBtn}`}
           >
             Say hello
           </a>

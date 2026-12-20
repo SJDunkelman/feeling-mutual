@@ -29,3 +29,9 @@
   to = "/#clients"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/training"
+  to = "/insight-orchestration"
+  status = 301
+  force = true

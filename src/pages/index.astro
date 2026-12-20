@@ -55,44 +55,43 @@ const principles = [
 
   <!-- HERO — a colour block that earns it: the one full field of maroon on the page.
 
-       The headline and the copy column now share a row rather than stacking, and
-       the split is 7/5 with the copy bottom-aligned — the same composition as
-       PageHero, which every interior page opens with. That was already the
-       site's dominant pattern; the home page was the one page not using it.
+       The headline and the copy column share a 7/5 row with the copy bottom-aligned
+       — the same composition as PageHero on interior pages. Wrapping the hero and
+       awards strip in a flex column sized to `min(100svh, 1120px)` on desktop keeps
+       the awards marquee anchored at the bottom of the opening viewport across
+       laptop and desktop heights (keeping "What we do" below the fold), while
+       capping the stretch on unusually tall screens. -->
+  <div class="flex flex-col lg:min-h-[min(100svh,1120px)]">
+    <Section tone="deep" pad="none" class="flex flex-1 flex-col">
+      <NavigationBar tone="dark" cta />
 
-       It is also 190px shorter than the stacked version, which is what puts the
-       awards strip below in the first viewport on a 1280x800 laptop. Proof that
-       sits under the fold does no work, and the brief was that the awards were
-       missing from the opening screen. -->
-  <Section tone="deep" pad="none">
-    <NavigationBar tone="dark" cta />
+      <div class="my-auto grid gap-y-10 pt-10 pb-16 md:pt-14 md:pb-20 lg:grid-cols-12 lg:gap-x-12 lg:py-16">
+        <h1 class="text-display-xl text-brand-300 lg:col-span-7">
+          Inspiring ideas that transform
+        </h1>
 
-    <div class="grid gap-y-10 pt-10 pb-16 md:pt-14 md:pb-20 lg:grid-cols-12 lg:gap-x-12 lg:pt-16 lg:pb-20">
-      <h1 class="text-display-xl text-brand-300 lg:col-span-7">
-        Inspiring ideas that transform
-      </h1>
-
-      <div class="flex flex-col gap-7 lg:col-span-5 lg:col-start-8 lg:self-end">
-        <p class="text-xl font-light text-brand-100 max-w-measure">
-          Research that inspires, improves and validates ideas.
-        </p>
-        <div class="flex flex-wrap items-center gap-x-8 gap-y-4">
-          <a
-            href="/services"
-            class="group inline-flex items-center gap-2.5 rounded-md bg-brand-300 px-6 py-3.5 text-base font-medium text-brand-800 transition-colors duration-text hover:bg-ink-50"
-          >
-            Research
-            <ArrowRight class="w-4 h-4 transition-transform duration-300 ease-out-soft group-hover:translate-x-1" />
-          </a>
-          <a href="/training" class="link text-base text-brand-100 transition-colors duration-text hover:text-brand-300">
-            Training
-          </a>
+        <div class="flex flex-col gap-7 lg:col-span-5 lg:col-start-8 lg:self-end">
+          <p class="text-xl font-light text-brand-100 max-w-measure">
+            Research that inspires, improves and validates ideas.
+          </p>
+          <div class="flex flex-wrap items-center gap-x-8 gap-y-4">
+            <a
+              href="/services"
+              class="group inline-flex items-center gap-2.5 rounded-md bg-brand-300 px-6 py-3.5 text-base font-medium text-brand-800 transition-colors duration-text hover:bg-ink-50"
+            >
+              Research
+              <ArrowRight class="w-4 h-4 transition-transform duration-300 ease-out-soft group-hover:translate-x-1" />
+            </a>
+            <a href="/insight-orchestration" class="link text-base text-brand-100 transition-colors duration-text hover:text-brand-300">
+              Insight Orchestration
+            </a>
+          </div>
         </div>
       </div>
-    </div>
-  </Section>
+    </Section>
 
-  <AwardsMarquee />
+    <AwardsMarquee />
+  </div>
 
   <!-- WHAT WE DO — neutral ground, asymmetric split, colour only as accent -->
   <Section id="what-we-do" tone="paper" pad="lg">
@@ -138,9 +137,9 @@ const principles = [
       <ServiceCard slug="/services#validate" title="Validate"
                    lead="Know the idea works."
                    description="Testing at scale to measure reactions to ideas with statistical rigour." />
-      <ServiceCard slug="/training" title="Training"
-                   lead="Upskill your research team."
-                   description="Do more insightful online qualitative research." />
+      <ServiceCard slug="/insight-orchestration" title="Insight Orchestration"
+                   lead="Orchestrate insight with AI."
+                   description="Tools, skills and systems that make AI-powered insight fast, authentic and trusted." />
     </div>
   </Section>
 
